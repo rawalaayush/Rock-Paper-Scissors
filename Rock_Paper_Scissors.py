@@ -14,7 +14,7 @@ while True:
     print(f"Bot Choose = {Bot}")
 
     if player == Bot:
-        print("It's a tie! Great minds think alike.")
+        print("It's a tie!! Great minds think alike.")
 
     elif (player == "Rock" and Bot == "Scissors"):
         print("You win! The bot is shaking right now.")
